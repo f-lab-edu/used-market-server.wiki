@@ -4,3 +4,5 @@
 * ## 젠킨스
 
 * ## 서비스 정의
+* ## 참고 사이트
+HTTP 통신: https://developer.mozilla.org/ko/docs/Web/HTTP/Messages
