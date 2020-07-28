@@ -6,4 +6,4 @@
 * ## 서비스 정의
 * ## 참고 사이트
 HTTP 통신: https://developer.mozilla.org/ko/docs/Web/HTTP/Messages
-\n 로깅: https://www.slideshare.net/dhrim/exception-log-practicalcodingguide
+<br/> 로깅: https://www.slideshare.net/dhrim/exception-log-practicalcodingguide
