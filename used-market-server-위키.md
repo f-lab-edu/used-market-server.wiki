@@ -1,5 +1,5 @@
 *  ## 기술 블로그
-1. [Issue](https://junshock5.tistory.com/category/used-market-server%20Project)
+1. [Blog](https://junshock5.tistory.com/category/used-market-server%20Project)
 
 * ## 젠킨스
 
