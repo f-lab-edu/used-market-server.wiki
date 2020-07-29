@@ -6,6 +6,6 @@
 
 * ## 서비스 정의
 * ## 참고 사이트
-* HTTP 통신: https://developer.mozilla.org/ko/docs/Web/HTTP/Messages
-* 로깅: https://www.slideshare.net/dhrim/exception-log-practicalcodingguide
-* 커밋 메시지 작성법: https://meetup.toast.com/posts/106
+1. HTTP 통신: https://developer.mozilla.org/ko/docs/Web/HTTP/Messages
+2. 로깅: https://www.slideshare.net/dhrim/exception-log-practicalcodingguide
+3. 커밋 메시지 작성법: https://meetup.toast.com/posts/106
