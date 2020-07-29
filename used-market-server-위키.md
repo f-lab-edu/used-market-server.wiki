@@ -1,5 +1,6 @@
-*  ## 기술 블로그
-1. [Blog](https://junshock5.tistory.com/category/used-market-server%20Project)
+*  ## 기술 블로그 및 이슈
+[Blog](https://junshock5.tistory.com/category/used-market-server%20Project)
+1. [다중 서버 환경에서 Session 공유 방법](https://junshock5.tistory.com/84?category=875035)
 
 * ## 젠킨스
 
