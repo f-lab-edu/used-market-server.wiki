@@ -1,4 +1,4 @@
-### **기술 블로그** 
+## **기술 블로그** 
 ###  https://junshock5.tistory.com/category/used-market-server%20Project 
 ## **이슈**
 ### 1. **다중 서버 환경에서 Session 공유 방법**<br/>https://junshock5.tistory.com/84?category=875035
@@ -14,7 +14,7 @@
 ### 11. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
 ## **젠킨스**
 ### http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
-### * **커밋 메세지 규칙**
+## **커밋 메세지 규칙**
 ### 참고: https://meetup.toast.com/posts/106
 ## **코드 컨벤션**
 
