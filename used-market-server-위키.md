@@ -16,7 +16,7 @@ https://junshock5.tistory.com/category/used-market-server%20Project
 http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 * **코드 컨벤션**
 
-* |ID|기본규칙|추가규칙|예시|
+|ID|기본규칙|추가규칙|예시|
 |------|---|---|---|
 |클래스  |  PascalCase|   			|  public class ProductDTO {}       |
 |인터페이스|  PascalCase|  (Prefix)I|  public interface ProductService {}|
