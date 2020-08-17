@@ -36,15 +36,15 @@ http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 1. 특수문자
 1. 헝가리안표기법 
 
-* 연결되는 문장은 동사+명사 형태로 만든다.
+연결되는 문장은 동사+명사 형태로 만든다.
 ex)passwordUpdate(X) -> updatePassword(O)
 
-* boolean 타입 반환을 위한 매서드나 프로퍼티는 앞에 is~ or has~ 를 붙힌다.
+boolean 타입 반환을 위한 매서드나 프로퍼티는 앞에 is~ or has~ 를 붙힌다.
 ex)  boolean isAddmin;
 
-* 대부분의 복합 용어는 대문자 표시를 위해 단일 단어로 취급한다.
+대부분의 복합 용어는 대문자 표시를 위해 단일 단어로 취급한다.
 
-* tap은 공백 4개로 대체한다.
+tap은 공백 4개로 대체한다.
 <br/> 참고: https://google.github.io/styleguide/javaguide.html
 
 * **커밋 메세지 규칙**
