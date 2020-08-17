@@ -14,6 +14,7 @@
 ### 11. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
 ## **젠킨스**
 ### http://ec2-54-180-145-35.ap-northeast-2.compute.amazonaws.com:8080/jenkins/
+***
 ## **커밋 메세지 규칙**
 ### 1. 제목 맨앞에 이슈번호 #1 붙이기
 ### 2. 제목과 본문을 한 줄 띄워 분리하기
