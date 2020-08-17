@@ -31,6 +31,8 @@
 |파라메터 |  CamelCase |            |  public void login(String id)     |
 |상수   |  UpperCase |  SnakeCase |  private static String LOGIN_ADMIN_ID;   |
 
+***
+
 ### **기타 명명 규칙 사용 지양**
 ### 1.약어 
 ### 2.밑줄
@@ -49,4 +51,5 @@
 ### 대부분의 복합 용어는 대문자 표시를 위해 단일 단어로 취급한다.
 
 ### tap은 공백 4개로 대체한다.
+
 ### 참고: https://google.github.io/styleguide/javaguide.html
