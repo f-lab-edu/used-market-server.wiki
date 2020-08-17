@@ -30,11 +30,11 @@ http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 |상수   |  UpperCase |  SnakeCase |  private static String LOGIN_ADMIN_ID;   |
 
 **기타 명명 규칙 사용 지양**
-* 약어 
-* 밑줄
-* 하이픈
-* 특수문자
-* 헝가리안표기법 
+1. 약어 
+1. 밑줄
+1. 하이픈
+1. 특수문자
+1. 헝가리안표기법 
 
 * 연결되는 문장은 동사+명사 형태로 만든다.
 ex)passwordUpdate(X) -> updatePassword(O)
