@@ -27,8 +27,7 @@ http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 |전역변수 |  CamelCase | 			|	 private String grade;          |
 |지역변수 |  CamelCase |  			|  int idIndex;                     |
 |파라메터 |  CamelCase |            |  public void login(String id)     |
-|상수   |  UpperCase |  SnakeCase |  private static LOGIN_ADMIN_ID;   |
-
+|상수   |  UpperCase |  SnakeCase |  private static String LOGIN_ADMIN_ID;   |
 
 기타 명명 규칙
 사용 지양
