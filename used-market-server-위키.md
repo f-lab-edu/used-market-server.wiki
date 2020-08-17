@@ -1,5 +1,5 @@
 *  ## 기술 블로그
-1. [Blog](https://junshock5.tistory.com/category/used-market-server%20Project)
+https://junshock5.tistory.com/category/used-market-server%20Project
 * ## 이슈
 1. [다중 서버 환경에서 Session 공유 방법](https://junshock5.tistory.com/84?category=875035)
 2. [mybatis 연동을 통한 중고물품 정렬및 검색 구현하기](https://junshock5.tistory.com/84?category=875035)
