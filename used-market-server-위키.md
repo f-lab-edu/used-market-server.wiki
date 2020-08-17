@@ -14,7 +14,5 @@ https://junshock5.tistory.com/category/used-market-server%20Project
 11. [junit을 이용한 테스트 코드 작성하기](https://junshock5.tistory.com/84?category=875035)
 * **젠킨스** <br/>
 http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
-* ## 참고 사이트
-1. HTTP 통신: https://developer.mozilla.org/ko/docs/Web/HTTP/Messages
-2. 로깅: https://www.slideshare.net/dhrim/exception-log-practicalcodingguide
-3. 커밋 메시지 작성법: https://meetup.toast.com/posts/106
+* ## 코드 컨벤션, 커밋 메세지 규칙
+커밋 메시지 작성법: https://meetup.toast.com/posts/106
