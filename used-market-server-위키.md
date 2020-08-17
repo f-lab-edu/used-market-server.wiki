@@ -13,8 +13,14 @@
 ### 10. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
 ### 11. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
 ## **젠킨스**
-### http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
+### http://ec2-54-180-145-35.ap-northeast-2.compute.amazonaws.com:8080/jenkins/
 ## **커밋 메세지 규칙**
+### 제목 맨앞에 이슈번호 #1 붙이기
+### 제목과 본문을 한 줄 띄워 분리하기
+### 제목 영어일 경우 첫글자 대문자로
+### 제목 끝에 . 금지
+### 제목은 명령조로
+### 본문은 어떻게보다 무엇을, 왜에 맞춰 작성하기
 ### 참고: https://meetup.toast.com/posts/106
 ## **코드 컨벤션**
 
