@@ -28,7 +28,8 @@ http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 |지역변수 |  CamelCase |  			|  int idIndex;                     |
 |파라메터 |  CamelCase |            |  public void login(String id)     |
 |상수   |  UpperCase |  SnakeCase |  private static LOGIN_ADMIN_ID;   |
-<br/> 참고: https://google.github.io/styleguide/javaguide.html
+
+
 기타 명명 규칙
 사용 지양
 약어사용
@@ -48,8 +49,7 @@ ex) bool IsTrue()
 
 
 대부분의 복합 용어는 대문자 표시를 위해 단일 단어로 취급한다.
-
-ref : C# msdn 일반 명명 규칙, C# msdn 대소문자 표기법, C# 명명 규칙 정리 git repo 
+<br/> 참고: https://google.github.io/styleguide/javaguide.html
 
 * **커밋 메세지 규칙**
 커밋 메시지 작성법: https://meetup.toast.com/posts/106
