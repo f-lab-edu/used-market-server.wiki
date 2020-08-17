@@ -12,39 +12,39 @@
 ### 9. **대용량 트래픽 게시글 검색시 캐싱 적용하기**<br/>https://junshock5.tistory.com/105?category=875035
 ### 10. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
 ### 11. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
-* **젠킨스** <br/>
-http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
-* **커밋 메세지 규칙**
-<br/> 참고: https://meetup.toast.com/posts/106
-* **코드 컨벤션**
+### * **젠킨스** <br/>
+### http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
+### * **커밋 메세지 규칙**
+### <br/> 참고: https://meetup.toast.com/posts/106
+### * **코드 컨벤션**
 
-|ID|기본규칙|추가규칙|예시|
-|------|---|---|---|
-|클래스  |  PascalCase|   			|  public class ProductDTO {}       |
-|인터페이스|  PascalCase|  (Prefix)I|  public interface ProductService {}|
-|패키지명 |  lowercase |  			|   package com.market.server.dto;  |
-|열거형  |  PascalCase|  			|   public enum Status {}           |
-|메소드  |  CamelCase | 			|	 public void register()         |
-|프로퍼티 |  CamelCase | 			|	 private int accountId;         |
-|전역변수 |  CamelCase | 			|	 private String grade;          |
-|지역변수 |  CamelCase |  			|  int idIndex;                     |
-|파라메터 |  CamelCase |            |  public void login(String id)     |
-|상수   |  UpperCase |  SnakeCase |  private static String LOGIN_ADMIN_ID;   |
+### |ID|기본규칙|추가규칙|예시|
+### |------|---|---|---|
+### |클래스  |  PascalCase|   			|  public class ProductDTO {}       |
+### |인터페이스|  PascalCase|  (Prefix)I|  public interface ProductService {}|
+### |패키지명 |  lowercase |  			|   package com.market.server.dto;  |
+### |열거형  |  PascalCase|  			|   public enum Status {}           |
+### |메소드  |  CamelCase | 			|	 public void register()         |
+### |프로퍼티 |  CamelCase | 			|	 private int accountId;         |
+### |전역변수 |  CamelCase | 			|	 private String grade;          |
+### |지역변수 |  CamelCase |  			|  int idIndex;                     |
+### |파라메터 |  CamelCase |            |  public void login(String id)     |
+### |상수   |  UpperCase |  SnakeCase |  private static String LOGIN_ADMIN_ID;   |
 
-**기타 명명 규칙 사용 지양**
-1. 약어 
-1. 밑줄
-1. 하이픈
-1. 특수문자
-1. 헝가리안표기법 
+### **기타 명명 규칙 사용 지양**
+### 1. 약어 
+### 1. 밑줄
+### 1. 하이픈
+### 1. 특수문자
+### 1. 헝가리안표기법 
 
-연결되는 문장은 동사+명사 형태로 만든다.
-ex)passwordUpdate(X) -> updatePassword(O)
+### 연결되는 문장은 동사+명사 형태로 만든다.
+### ex)passwordUpdate(X) -> updatePassword(O)
 
-boolean 타입 반환을 위한 매서드나 프로퍼티는 앞에 is~ or has~ 를 붙힌다.
-ex)  boolean isAddmin;
+### boolean 타입 반환을 위한 매서드나 프로퍼티는 앞에 is~ or has~ 를 붙힌다.
+### ex)  boolean isAddmin;
 
-대부분의 복합 용어는 대문자 표시를 위해 단일 단어로 취급한다.
+### 대부분의 복합 용어는 대문자 표시를 위해 단일 단어로 취급한다.
 
-tap은 공백 4개로 대체한다.
+### tap은 공백 4개로 대체한다.
 ### 참고: https://google.github.io/styleguide/javaguide.html
