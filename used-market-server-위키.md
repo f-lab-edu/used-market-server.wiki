@@ -15,40 +15,19 @@ https://junshock5.tistory.com/category/used-market-server%20Project
 * **젠킨스** <br/>
 http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 * **코드 컨벤션**
-Naming Convention
-식별자 명명 규칙
-
 |ID|기본규칙|추가규칙|예시|
 |------|---|---|---|
-|테스트1|테스트2|테스트3|테스트4|
-|테스트1|테스트2|테스트3|테스트4|
-|테스트1|테스트2|테스트3|테스트4|
-
-ID   기본규칙   추가규칙   예시
-클래스   PascalCase   
-public class MyClass {}
-구조체   PascalCase   
-public struct MyStruct {}
-인터페이스   PascalCase   (Prefix)I   Interface IMyInterface {}
-네임스페이스   PascalCase   
-namespace System.Security {}
-열거형   PascalCase   
-public enum FileMode {}
-메소드   PascalCase   
-public string ToString();
-프로퍼티   PascalCase   
-public string PhoneNumber { get; }
-이벤트   PascalCase   
-public event EventHandler Exited;
-전역변수   CamelCase   
-private int age;
-지역변수   CamelCase   
-int age;
-파라메터   CamelCase   
-public void Call(string phoneNumber)
-상수   UpperCase   SnakeCase   public const int BUFFER_SIZE
-
-
+|클래스  |  PascalCase|   			|  public class ProductDTO {}       |
+|인터페이스|  PascalCase|  (Prefix)I|  public interface ProductService {}|
+|패키지명 |  lowercase |  			|   package com.market.server.dto;  |
+|열거형  |  PascalCase|  			|   public enum Status {}           |
+|메소드  |  CamelCase | 			|	 public void register()         |
+|프로퍼티 |  CamelCase | 			|	 private int accountId;         |
+|전역변수 |  CamelCase | 			|	 private String grade;          |
+|지역변수 |  CamelCase |  			|  int idIndex;                     |
+|파라메터 |  CamelCase |            |  public void login(String id)     |
+|상수   |  UpperCase |  SnakeCase |  private static LOGIN_ADMIN_ID;   |
+<br/> 참고: https://google.github.io/styleguide/javaguide.html
 기타 명명 규칙
 사용 지양
 약어사용
