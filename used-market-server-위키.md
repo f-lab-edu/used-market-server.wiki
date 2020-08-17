@@ -18,18 +18,18 @@
 ### <br/> 참고: https://meetup.toast.com/posts/106
 ### * **코드 컨벤션**
 
-### |ID|기본규칙|추가규칙|예시|
-### |------|---|---|---|
-### |클래스  |  PascalCase|   			|  public class ProductDTO {}       |
-### |인터페이스|  PascalCase|  (Prefix)I|  public interface ProductService {}|
-### |패키지명 |  lowercase |  			|   package com.market.server.dto;  |
-### |열거형  |  PascalCase|  			|   public enum Status {}           |
-### |메소드  |  CamelCase | 			|	 public void register()         |
-### |프로퍼티 |  CamelCase | 			|	 private int accountId;         |
-### |전역변수 |  CamelCase | 			|	 private String grade;          |
-### |지역변수 |  CamelCase |  			|  int idIndex;                     |
-### |파라메터 |  CamelCase |            |  public void login(String id)     |
-### |상수   |  UpperCase |  SnakeCase |  private static String LOGIN_ADMIN_ID;   |
+|ID|기본규칙|추가규칙|예시|
+|------|---|---|---|
+|클래스  |  PascalCase|   			|  public class ProductDTO {}       |
+|인터페이스|  PascalCase|  (Prefix)I|  public interface ProductService {}|
+|패키지명 |  lowercase |  			|   package com.market.server.dto;  |
+|열거형  |  PascalCase|  			|   public enum Status {}           |
+|메소드  |  CamelCase | 			|	 public void register()         |
+|프로퍼티 |  CamelCase | 			|	 private int accountId;         |
+|전역변수 |  CamelCase | 			|	 private String grade;          |
+|지역변수 |  CamelCase |  			|  int idIndex;                     |
+|파라메터 |  CamelCase |            |  public void login(String id)     |
+|상수   |  UpperCase |  SnakeCase |  private static String LOGIN_ADMIN_ID;   |
 
 ### **기타 명명 규칙 사용 지양**
 ### 1. 약어 
