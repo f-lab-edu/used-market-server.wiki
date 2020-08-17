@@ -29,15 +29,12 @@ http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 |파라메터 |  CamelCase |            |  public void login(String id)     |
 |상수   |  UpperCase |  SnakeCase |  private static String LOGIN_ADMIN_ID;   |
 
-기타 명명 규칙
-사용 지양
-약어사용
-사용 금지
-밑줄
-하이픈
-특수문자
-헝가리안표기법
-예약어 (ex) int)
+기타 명명 규칙 사용 지양 
+<br/> ex) 약어 
+<br/> 밑줄
+<br/> 하이픈
+<br/> 특수문자
+<br/> 헝가리안표기법 
 
 연결되는 문장은 동사+명사 형태로 만든다.
 ex)ProcessRun(X) -> RunProcess(O)
