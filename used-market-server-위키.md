@@ -14,10 +14,8 @@ https://junshock5.tistory.com/category/used-market-server%20Project
 11. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
 * **젠킨스** <br/>
 http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
-* **코드 컨벤션, 커밋 메세지 규칙**
-
+* **코드 컨벤션**
 Naming Convention
-
 식별자 명명 규칙
 ID   기본규칙   추가규칙   예시
 클래스   PascalCase   
@@ -67,3 +65,4 @@ ex) bool IsTrue()
 ref : C# msdn 일반 명명 규칙, C# msdn 대소문자 표기법, C# 명명 규칙 정리 git repo 
 
 커밋 메시지 작성법: https://meetup.toast.com/posts/106
+* **커밋 메세지 규칙**
