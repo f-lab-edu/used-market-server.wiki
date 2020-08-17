@@ -12,8 +12,8 @@ https://junshock5.tistory.com/category/used-market-server%20Project
 9. [대용량 트래픽 게시글 검색시 캐싱 적용하기](https://junshock5.tistory.com/105?category=875035)
 10. [웹소켓을 이용한 1:1 채팅 구현하기](https://junshock5.tistory.com/106?category=875035)
 11. [junit을 이용한 테스트 코드 작성하기](https://junshock5.tistory.com/84?category=875035)
-* ## 젠킨스
-* http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
+* 젠킨스 <br/>
+http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 * ## 참고 사이트
 1. HTTP 통신: https://developer.mozilla.org/ko/docs/Web/HTTP/Messages
 2. 로깅: https://www.slideshare.net/dhrim/exception-log-practicalcodingguide
