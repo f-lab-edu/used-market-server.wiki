@@ -64,5 +64,5 @@ ex) bool IsTrue()
 
 ref : C# msdn 일반 명명 규칙, C# msdn 대소문자 표기법, C# 명명 규칙 정리 git repo 
 
-커밋 메시지 작성법: https://meetup.toast.com/posts/106
 * **커밋 메세지 규칙**
+커밋 메시지 작성법: https://meetup.toast.com/posts/106
