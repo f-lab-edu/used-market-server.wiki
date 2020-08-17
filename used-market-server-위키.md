@@ -15,4 +15,55 @@ https://junshock5.tistory.com/category/used-market-server%20Project
 * **젠킨스** <br/>
 http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 * **코드 컨벤션, 커밋 메세지 규칙**
+
+Naming Convention
+
+식별자 명명 규칙
+ID   기본규칙   추가규칙   예시
+클래스   PascalCase   
+public class MyClass {}
+구조체   PascalCase   
+public struct MyStruct {}
+인터페이스   PascalCase   (Prefix)I   Interface IMyInterface {}
+네임스페이스   PascalCase   
+namespace System.Security {}
+열거형   PascalCase   
+public enum FileMode {}
+메소드   PascalCase   
+public string ToString();
+프로퍼티   PascalCase   
+public string PhoneNumber { get; }
+이벤트   PascalCase   
+public event EventHandler Exited;
+전역변수   CamelCase   
+private int age;
+지역변수   CamelCase   
+int age;
+파라메터   CamelCase   
+public void Call(string phoneNumber)
+상수   UpperCase   SnakeCase   public const int BUFFER_SIZE
+
+
+기타 명명 규칙
+사용 지양
+약어사용
+사용 금지
+밑줄
+하이픈
+특수문자
+헝가리안표기법
+예약어 (ex) int)
+
+연결되는 문장은 동사+명사 형태로 만든다.
+ex)ProcessRun(X) -> RunProcess(O)
+
+
+boolean 타입 반환을 위한 매서드나 프로퍼티는 앞에 Is~ or Has~ 를 붙힌다.
+ex) bool IsTrue()
+
+
+대부분의 복합 용어는 대문자 표시를 위해 단일 단어로 취급한다.
+
+ref : C# msdn 일반 명명 규칙, C# msdn 대소문자 표기법, C# 명명 규칙 정리 git repo 
+
 커밋 메시지 작성법: https://meetup.toast.com/posts/106
