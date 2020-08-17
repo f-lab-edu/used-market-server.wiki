@@ -47,4 +47,4 @@ ex)  boolean isAddmin;
 대부분의 복합 용어는 대문자 표시를 위해 단일 단어로 취급한다.
 
 tap은 공백 4개로 대체한다.
-<br/> 참고: https://google.github.io/styleguide/javaguide.html
+### 참고: https://google.github.io/styleguide/javaguide.html
