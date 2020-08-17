@@ -29,7 +29,7 @@ http://ec2-15-164-169-170.ap-northeast-2.compute.amazonaws.com:8080/jenkins
 |파라메터 |  CamelCase |            |  public void login(String id)     |
 |상수   |  UpperCase |  SnakeCase |  private static String LOGIN_ADMIN_ID;   |
 
-* **기타 명명 규칙 사용 지양**
+**기타 명명 규칙 사용 지양**
 * 약어 
 * 밑줄
 * 하이픈
