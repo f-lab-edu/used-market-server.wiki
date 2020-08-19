@@ -5,12 +5,13 @@
 ### 3. **REST API 정의와 중고거래 사이트에 적용하기**<br/>https://junshock5.tistory.com/107?category=875035
 ### 4. **각종 Http Status값은 어떻게 설정해야 할까?**<br/>https://junshock5.tistory.com/84?category=875035
 ### 5. **swagger 연동을 통한 자동 API 문서 생성하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 6. **로그인 확인 코드 AOP 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 7. **Log4j2 Logback Log4j 차이 및 적용하기**<br/>https://junshock5.tistory.com/124?category=875035
-### 8. **jenkins CI 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 9. **대용량 트래픽 게시글 검색시 캐싱 적용하기**<br/>https://junshock5.tistory.com/105?category=875035
-### 10. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
+### 6. **i18n 설정과 Messagesource를 통한 다국어 처리**<br/>https://junshock5.tistory.com/84?category=875035
+### 7. **로그인 확인 코드 AOP 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
+### 8. **Log4j2 Logback Log4j 차이 및 적용하기**<br/>https://junshock5.tistory.com/124?category=875035
+### 9. **jenkins CI 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
+### 10. **대용량 트래픽 게시글 검색시 캐싱 적용하기**<br/>https://junshock5.tistory.com/105?category=875035
 ### 11. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
+### 12. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
 
 ***
 
