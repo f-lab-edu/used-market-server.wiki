@@ -2,7 +2,7 @@
 ### **젠킨스 주소** <br/> http://ec2-54-180-145-35.ap-northeast-2.compute.amazonaws.com:8080/jenkins/job/Used-Market-Server/
 ## **이슈**
 ### 1. **다중 서버 환경에서 Session 공유 방법**<br/>https://junshock5.tistory.com/84?category=875035
-### 2. **mybatis로 Mysql 연동 후 중고물품 정렬 및 검색 구현하기**<br/>https://junshock5.tistory.com/84?category=875035
+### 2. **Mybatis로 Mysql 연동 후 중고물품 정렬 및 검색 구현하기**<br/>https://junshock5.tistory.com/84?category=875035
 ### 3. **REST API 정의와 중고거래 사이트에 적용하기**<br/>https://junshock5.tistory.com/107?category=875035
 ### 4. **각종 Http Status값은 어떻게 설정해야 할까?**<br/>https://junshock5.tistory.com/84?category=875035
 ### 5. **swagger 연동을 통한 자동 API 문서 생성하기**<br/>https://junshock5.tistory.com/84?category=875035
