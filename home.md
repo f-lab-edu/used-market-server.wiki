@@ -27,7 +27,6 @@
 ### 4. 제목 끝에 . 금지
 ### 5. 제목은 명령조로
 ### 6. 본문은 어떻게보다 무엇을, 왜에 맞춰 작성하기
-### 참고: https://meetup.toast.com/posts/106
 
 ***
 
@@ -68,6 +67,7 @@
 
 ### 4. tap은 공백 4개로 대체한다.
 
-### 참고: https://google.github.io/styleguide/javaguide.html
-
+### 참고
+### 코드 컨벤션: https://google.github.io/styleguide/javaguide.html
+### 좋은 커밋 메세지: https://meetup.toast.com/posts/106
 ***
