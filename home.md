@@ -1,4 +1,6 @@
 ### **블로그 주소** <br/> https://junshock5.tistory.com/category/used-market-server%20Project 
+***
+### **젠킨스** <br/> http://ec2-54-180-145-35.ap-northeast-2.compute.amazonaws.com:8080/jenkins/job/Used-Market-Server/
 ## **이슈**
 ### 1. **다중 서버 환경에서 Session 공유 방법**<br/>https://junshock5.tistory.com/84?category=875035
 ### 2. **mybatis 연동을 통한 중고물품 정렬 및 검색 구현하기**<br/>https://junshock5.tistory.com/84?category=875035
@@ -12,10 +14,6 @@
 ### 10. **대용량 트래픽 게시글 검색시 캐싱 적용하기**<br/>https://junshock5.tistory.com/105?category=875035
 ### 11. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
 ### 12. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
-
-***
-
-### **젠킨스** <br/> http://ec2-54-180-145-35.ap-northeast-2.compute.amazonaws.com:8080/jenkins/job/Used-Market-Server/
 
 ***
 
