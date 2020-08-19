@@ -8,7 +8,7 @@
 ### 5. **swagger 연동을 통한 자동 API 문서 생성하기**<br/>https://junshock5.tistory.com/84?category=875035
 ### 6. **i18n 설정과 Messagesource를 통한 다국어 처리**<br/>https://junshock5.tistory.com/84?category=875035
 ### 7. **로그인 확인 코드 AOP 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 8. **Log4j2 Logback Log4j 차이 및 적용하기**<br/>https://junshock5.tistory.com/124?category=875035
+### 8. **Log4j2 Log4j Logback 차이를 이해하고 적용하기**<br/>https://junshock5.tistory.com/124?category=875035
 ### 9. **jenkins CI 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
 ### 10. **대용량 트래픽 게시글 검색시 캐싱 적용하기**<br/>https://junshock5.tistory.com/105?category=875035
 ### 11. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
