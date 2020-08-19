@@ -3,7 +3,7 @@
 ## **이슈**
 ### 1. **다중 서버 환경에서 Session 공유 방법**<br/>https://junshock5.tistory.com/84?category=875035
 ### 2. **Mybatis로 Mysql 연동 후 중고물품 정렬 및 검색 구현하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 3. **REST API 정의와 중고거래 사이트에 적용하기**<br/>https://junshock5.tistory.com/107?category=875035
+### 3. **REST API 정의와 중고거래 프로젝트에 적용하기**<br/>https://junshock5.tistory.com/107?category=875035
 ### 4. **각종 Http Status값은 어떻게 설정해야 할까?**<br/>https://junshock5.tistory.com/84?category=875035
 ### 5. **swagger 연동을 통한 자동 API 문서 생성하기**<br/>https://junshock5.tistory.com/84?category=875035
 ### 6. **i18n 설정과 Messagesource를 통한 다국어 처리**<br/>https://junshock5.tistory.com/84?category=875035
