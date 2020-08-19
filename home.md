@@ -11,6 +11,9 @@
 ### 9. **대용량 트래픽 게시글 검색시 캐싱 적용하기**<br/>https://junshock5.tistory.com/105?category=875035
 ### 10. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
 ### 11. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
+
+***
+
 ## **젠킨스**
 ### http://ec2-54-180-145-35.ap-northeast-2.compute.amazonaws.com:8080/jenkins/job/Used-Market-Server/
 ## **커밋 메세지 규칙**
