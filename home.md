@@ -1,5 +1,4 @@
 ### **블로그 주소** <br/> https://junshock5.tistory.com/category/used-market-server%20Project 
-***
 ### **젠킨스** <br/> http://ec2-54-180-145-35.ap-northeast-2.compute.amazonaws.com:8080/jenkins/job/Used-Market-Server/
 ## **이슈**
 ### 1. **다중 서버 환경에서 Session 공유 방법**<br/>https://junshock5.tistory.com/84?category=875035
