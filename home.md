@@ -3,15 +3,14 @@
 ## **이슈**
 ### 1. **다중 서버 환경에서 Session 공유 방법**<br/>https://junshock5.tistory.com/84?category=875035
 ### 2. **REST API 정의와 중고거래 프로젝트에 적용하기**<br/>https://junshock5.tistory.com/107?category=875035
-### 3. **로그인 체크시 Http Status값 효율적으로 설정하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 4. **swagger 연동을 통한 자동 API 문서 생성하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 5. **i18n 설정과 Messagesource를 통한 다국어 처리**<br/>https://junshock5.tistory.com/84?category=875035
-### 6. **로그인 확인 코드 AOP 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 7. **Log4j2 Log4j Logback 차이를 이해하고 적용하기**<br/>https://junshock5.tistory.com/124?category=875035
-### 8. **jenkins CI 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 9. **대용량 트래픽 환경에서 게시글 검색시 캐싱 적용하기**<br/>https://junshock5.tistory.com/105?category=875035
-### 10. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
-### 11. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
+### 3. **swagger 연동을 통한 자동 API 문서 생성하기**<br/>https://junshock5.tistory.com/84?category=875035
+### 4. **i18n 설정과 Messagesource를 통한 다국어 처리**<br/>https://junshock5.tistory.com/84?category=875035
+### 5. **로그인 확인 코드 AOP 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
+### 6. **Log4j2 Log4j Logback 차이를 이해하고 적용하기**<br/>https://junshock5.tistory.com/124?category=875035
+### 7. **jenkins CI 적용하기**<br/>https://junshock5.tistory.com/84?category=875035
+### 8. **대용량 트래픽 환경에서 게시글 검색시 캐싱 적용하기**<br/>https://junshock5.tistory.com/105?category=875035
+### 9. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/84?category=875035
+### 10. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
 
 ***
 
