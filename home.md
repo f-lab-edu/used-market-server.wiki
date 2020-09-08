@@ -9,8 +9,9 @@
 ### 6. **Log4j2 Log4j Logback 차이를 이해하고 적용하기**<br/>https://junshock5.tistory.com/124?category=875035
 ### 7. **jenkins CI 적용하기**<br/>https://junshock5.tistory.com/129
 ### 8. **대용량 트래픽 환경에서 게시글 검색시 캐싱 적용하기**<br/>https://junshock5.tistory.com/105?category=875035
-### 9. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/128
-### 10. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
+### 9. **웹소켓을 이용한 1:1 채팅 구현하기**<br/>https://junshock5.tistory.com/106?category=875035
+### 10. **junit을 이용한 테스트 코드 작성하기**<br/>https://junshock5.tistory.com/128
+
 
 ***
 
